@@ -1,3 +1,5 @@
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/veraxis-protocol/legion)](https://m8ven.ai/mcp/veraxis-protocol/legion?s=readme)
 # LEGION Deal Rescue
 
 **From a real CAD drawing to a verified collective deal and its PayPal payments — and every step is checked, not claimed.**
